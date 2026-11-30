@@ -1,14 +1,12 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="susanya27" />
+</p>
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:140c0e,50:4a1c1a,100:415176&height=200&section=header&text=susanya27&fontSize=46&fontColor=d1b899&fontAlignY=38&animation=fadeIn&desc=Kyiv%20%E2%80%A2%2016%20y.o.%20%E2%80%A2%20Systems%20%26%20GPU%20Tooling&descSize=15&descColor=b8a79b" width="100%" alt="Header Banner" />
-
-<!-- Typing SVG -->
-<a href="https://github.com/susanya27">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=D1B899&center=true&vCenter=true&width=580&height=42&lines=Low-level+systems+%26+GPU+drivers;Metal+3+%2F+Vulkan+1.3+%E2%80%A2+C%2B%2B+%E2%80%A2+Rust+%E2%80%A2+Python;Building+tools+%26+mods+from+Kyiv" alt="Typing SVG" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/susanya27">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=D1B899&center=true&vCenter=true&width=580&height=42&lines=Low-level+systems+%26+GPU+drivers;Metal+3+%2F+Vulkan+1.3+%E2%80%A2+C%2B%2B+%C2%B7+Rust+%C2%B7+Python;Building+tools+%26+mods+from+Kyiv" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
