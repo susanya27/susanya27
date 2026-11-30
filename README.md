@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" width="100%" alt="susanya27" />
+  <img src="./assets/hero-mono.svg" width="100%" alt="susanya27" />
 </p>
 
 <p align="center">
   <a href="https://github.com/susanya27/tauri-silicon-driver">
-    <img src="./assets/about.svg?v=2" width="100%" alt="About susanya27" />
+    <img src="./assets/about-mono.svg" width="100%" alt="About susanya27" />
   </a>
 </p>
 
