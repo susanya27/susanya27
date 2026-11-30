@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-label="susanya27">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0b0d" />
+      <stop offset="52%" stop-color="#140e10" />
+      <stop offset="100%" stop-color="#0c1018" />
+    </linearGradient>
+    <radialGradient id="warm" cx="18%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#6e251b" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0d0b0d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cool" cx="85%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#354a6e" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0d0b0d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#efe0cb" />
+      <stop offset="55%" stop-color="#d1b899" />
+      <stop offset="100%" stop-color="#a6835f" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4563d" stop-opacity="0" />
+      <stop offset="25%" stop-color="#c4563d" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#d1b899" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#627ba8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#627ba8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .serif { font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <rect width="1000" height="200" rx="12" fill="url(#bg)" />
+  <rect width="1000" height="200" rx="12" fill="url(#warm)" />
+  <rect width="1000" height="200" rx="12" fill="url(#cool)" />
+  <rect x="0.5" y="0.5" width="999" height="199" rx="12" fill="none" stroke="#3b231e" stroke-width="1" />
+
+  <!-- Subtle corner ticks -->
+  <g stroke="#d1b899" stroke-opacity="0.45" stroke-width="1.2" fill="none">
+    <path d="M 14 28 L 14 18 Q 14 14 18 14 L 28 14" />
+    <path d="M 972 14 L 982 14 Q 986 14 986 18 L 986 28" />
+    <path d="M 14 172 L 14 182 Q 14 186 18 186 L 28 186" />
+    <path d="M 972 186 L 982 186 Q 986 186 986 182 L 986 172" />
+  </g>
+
+  <text x="500" y="54" text-anchor="middle" class="mono" font-size="11" letter-spacing="3.2" fill="#8b7a70">KYIV · 16 Y.O. · LOW-LEVEL &amp; GPU</text>
+  <text x="500" y="114" text-anchor="middle" class="serif" font-size="56" font-weight="700" letter-spacing="1.5" fill="url(#goldText)">susanya27</text>
+  <rect x="260" y="134" width="480" height="1.2" fill="url(#accentLine)" />
+  <text x="500" y="162" text-anchor="middle" class="mono" font-size="13" letter-spacing="0.6" fill="#b8a79b">GPU translation layers, driver packaging &amp; systems tooling</text>
+
+  <!-- Subtle animated embers -->
+  <circle cx="190" cy="160" r="1.4" fill="#c4563d">
+    <animate attributeName="cy" values="175;30" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.75;0" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="810" cy="150" r="1.4" fill="#7eaed9">
+    <animate attributeName="cy" values="175;25" dur="11s" begin="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.65;0" dur="11s" begin="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="720" cy="165" r="1.2" fill="#d1b899">
+    <animate attributeName="cy" values="180;40" dur="13s" begin="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.55;0" dur="13s" begin="4s" repeatCount="indefinite" />
+  </circle>
+</svg>
