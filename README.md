@@ -62,7 +62,6 @@
 
 </div>
 
-<!-- Footer Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:415176,50:4a1c1a,100:140c0e&height=100&section=footer" width="100%" alt="Footer Banner" />
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
+</p>
