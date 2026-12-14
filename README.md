@@ -4,9 +4,9 @@
   </a>
 </p>
 
-# Projects
+# Susanya27 — Graphics and Interactive Projects
 
-I work on experimental graphics, compatibility software and interactive web projects.
+Susanya27 develops experimental graphics and compatibility software, NVIDIA GPU projects and interactive web experiences. Explore the source code, releases and project documentation below.
 
 ## VODKA GTX 1660
 
