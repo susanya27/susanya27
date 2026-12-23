@@ -6,5 +6,4 @@
 
 ## Projects
 
-- [VODKA GTX 1660](https://github.com/susanya27/vodka-gtx1660) — experimental VODKA fork for GTX 1660 Super 6 GB, with lighting, FSR and frame generation work.
 - [Tauri Silicon Driver](https://github.com/susanya27/tauri-silicon-driver) — experimental NVIDIA GPU support for macOS Sequoia and Tahoe.
